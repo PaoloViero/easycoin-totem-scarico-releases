@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFhSczlPbUxZRXVsQWFzQWZRNHpkQkdXSUhjZG1NbmwvM2plM1hjT1krcHQ3dWpxWEsyT2duYTNiWVpmV1V4eExUa2RqUE04R3JpSnErcDgwallWRHh2b1lGQlQ4WlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTE1MDA1CWZpbGU6RWFzeUNvaW4gVG90ZW0gU2Nhcmljb18yLjIuMV94NjQtc2V0dXAuZXhlCkNlUVN1Ky9TR1lkcnl4UysyYTVzSW1weldzUVJZeVdQODg3amVkUlphYXV3Z0lzVE0wNnJGRG9yaFhHRWVCRGtuZDFVZGVFWTQ4NWpWekFJNU42VkR3PT0K",
-                                             "url":  "https://github.com/PaoloViero/easycoin-totem-scarico-releases/releases/download/v2.2.1/EasyCoin.Totem.Scarico_2.2.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFhSczlPbUxZRWhPc3FGRHlNZ0hQcjZhdmFoSXBCN0V0S01zQjNNVHVFZVdBenpsQWgrdWFqTjNKRVNXVHlaWTRpSkN5ZGEzamE3QmZlM1U5Tzd6SG5TeGs3L3pDWXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzI4NDU0CWZpbGU6RWFzeUNvaW4gVG90ZW0gU2Nhcmljb18yLjIuMl94NjQtc2V0dXAuZXhlCjN0Mm5DTWx1TWorWFJGQWRGMjJqWm41bTZYSERvdGVNOHB5Y3hVb2YzdXpHZlRsdUdUOE5ONXBtYTljWHUvNXNva09oVVNEeVZBVnZ1eHFSbUI2NkJBPT0K",
+                                             "url":  "https://github.com/PaoloViero/easycoin-totem-scarico-releases/releases/download/v2.2.2/EasyCoin.Totem.Scarico_2.2.2_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-10-20T16:50:37Z",
-    "version":  "2.2.1",
-    "notes":  "Aggiornamento EasyCoin Totem Scarico versione 2.2.1."
+    "pub_date":  "2026-11-10T16:34:40Z",
+    "version":  "2.2.2",
+    "notes":  "Aggiornamento EasyCoin Totem Scarico versione 2.2.2."
 }
